@@ -1,0 +1,14 @@
+# Secrets. A key is never in a file of this repository
+.env
+.env.*
+
+# Local settings of an agent
+.claude/settings.local.json
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+
+# Systems
+.DS_Store

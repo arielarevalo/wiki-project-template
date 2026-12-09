@@ -1,0 +1,27 @@
+{
+  "hooks": {
+    "SessionStart": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 \"$CLAUDE_PROJECT_DIR\"/.claude/wiki/fetch.py",
+            "timeout": 150,
+            "statusMessage": "Getting the wiki"
+          }
+        ]
+      }
+    ]
+  },
+  "extraKnownMarketplaces": {
+    "open-knowledge-format": {
+      "source": {
+        "source": "github",
+        "repo": "open-knowledge-format/open-knowledge-format"
+      }
+    }
+  },
+  "enabledPlugins": {
+    "okf@open-knowledge-format": true
+  }
+}
