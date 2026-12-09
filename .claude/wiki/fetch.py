@@ -47,7 +47,7 @@ def message():
         "Each fact about the world, about the owner and about the inquiry is there. This repository holds only what "
         "nothing outside this project would cite. Do not copy a page of the wiki into this repository.",
         "Read it with your file tools: open `index.md`, then the `index.md` of a kind, then the page. Search with "
-        "grep. The block \"Linked from\" at the end of a page has its reverse links. The `okf-consume` skill, if it "
+        "grep. The frontmatter key `x-wiki-linked-from` of a page has its reverse links, as paths from the bundle root. The `okf-consume` skill, if it "
         "is installed, reports the trust and the freshness of each page that you use.",
         "Never write in that directory. To send the wiki a fact that you learned here, run "
         "`python3 .claude/wiki/capture.py SLUG < file`. It opens a pull request that adds the file to the inbox of "
